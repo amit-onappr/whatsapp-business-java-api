@@ -17,7 +17,8 @@ import com.whatsapp.api.domain.templates.type.ComponentType;
 @JsonSubTypes({@JsonSubTypes.Type(value = ButtonComponent.class, name = "BUTTONS"), //
         @JsonSubTypes.Type(value = FooterComponent.class, name = "FOOTER"), //
         @JsonSubTypes.Type(value = HeaderComponent.class, name = "HEADER"), //
-        @JsonSubTypes.Type(value = BodyComponent.class, name = "BODY")})//
+        @JsonSubTypes.Type(value = BodyComponent.class, name = "BODY"), //
+        @JsonSubTypes.Type(value = CarouselComponent.class, name = "CAROUSEL")})//
 public class Component<T extends Component<T>> {
     /**
      * <b>Required.</b>
@@ -27,6 +28,7 @@ public class Component<T extends Component<T>> {
      * <li>HEADER</li>
      * <li>FOOTER</li>
      * <li>BUTTONS</li>
+     * <li>CAROUSEL</li>
      * </ul>
      */
     @JsonProperty("type")

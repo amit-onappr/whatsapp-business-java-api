@@ -1,0 +1,100 @@
+{
+  "data": [
+    {
+      "name": "baat_carousel_test",
+      "parameter_format": "POSITIONAL",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, here are two picks for you this week.",
+          "example": {
+            "body_text": [
+              [
+                "Amit"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "CAROUSEL",
+          "cards": [
+            {
+              "components": [
+                {
+                  "type": "HEADER",
+                  "format": "IMAGE",
+                  "example": {
+                    "header_handle": [
+                      "https://scontent.whatsapp.net/v/t61.29466-34/card1.jpg?ccb=1-7"
+                    ]
+                  }
+                },
+                {
+                  "type": "BODY",
+                  "text": "First pick of the week."
+                },
+                {
+                  "type": "BUTTONS",
+                  "buttons": [
+                    {
+                      "type": "QUICK_REPLY",
+                      "text": "Tell me more"
+                    },
+                    {
+                      "type": "URL",
+                      "text": "Open website",
+                      "url": "https://www.baat.ai/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "components": [
+                {
+                  "type": "HEADER",
+                  "format": "IMAGE",
+                  "example": {
+                    "header_handle": [
+                      "https://scontent.whatsapp.net/v/t61.29466-34/card2.jpg?ccb=1-7"
+                    ]
+                  }
+                },
+                {
+                  "type": "BODY",
+                  "text": "Second pick of the week."
+                },
+                {
+                  "type": "BUTTONS",
+                  "buttons": [
+                    {
+                      "type": "QUICK_REPLY",
+                      "text": "Tell me more"
+                    },
+                    {
+                      "type": "URL",
+                      "text": "Open website",
+                      "url": "https://www.baat.ai/"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "language": "en",
+      "status": "PENDING",
+      "category": "MARKETING",
+      "disable_ios_autofill": false,
+      "is_primary_device_delivery_only": false,
+      "id": "1470105974517776"
+    }
+  ],
+  "paging": {
+    "cursors": {
+      "before": "MAZDZD",
+      "after": "MjQZD"
+    }
+  }
+}

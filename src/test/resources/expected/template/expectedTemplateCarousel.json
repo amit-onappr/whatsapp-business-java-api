@@ -1,0 +1,85 @@
+{
+  "name": "baat_carousel_test",
+  "category": "MARKETING",
+  "language": "en",
+  "components": [
+    {
+      "type": "BODY",
+      "text": "Hi {{1}}, here are two picks for you this week.",
+      "example": {
+        "body_text": [
+          [
+            "Amit"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "CAROUSEL",
+      "cards": [
+        {
+          "components": [
+            {
+              "type": "HEADER",
+              "format": "IMAGE",
+              "example": {
+                "header_handle": [
+                  "4::aW1hZ2UvanBlZw==:handle1"
+                ]
+              }
+            },
+            {
+              "type": "BODY",
+              "text": "First pick of the week."
+            },
+            {
+              "type": "BUTTONS",
+              "buttons": [
+                {
+                  "type": "QUICK_REPLY",
+                  "text": "Tell me more"
+                },
+                {
+                  "type": "URL",
+                  "text": "Open website",
+                  "url": "https://www.baat.ai/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "components": [
+            {
+              "type": "HEADER",
+              "format": "IMAGE",
+              "example": {
+                "header_handle": [
+                  "4::aW1hZ2UvanBlZw==:handle2"
+                ]
+              }
+            },
+            {
+              "type": "BODY",
+              "text": "Second pick of the week."
+            },
+            {
+              "type": "BUTTONS",
+              "buttons": [
+                {
+                  "type": "QUICK_REPLY",
+                  "text": "Tell me more"
+                },
+                {
+                  "type": "URL",
+                  "text": "Open website",
+                  "url": "https://www.baat.ai/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "messaging_product": "whatsapp",
+  "recipient_type": "individual",
+  "to": "a_phone_number_to_test",
+  "type": "template",
+  "template": {
+    "name": "baat_carousel_test",
+    "language": {
+      "code": "en"
+    },
+    "components": [
+      {
+        "type": "body",
+        "parameters": [
+          {
+            "type": "text",
+            "text": "Amit"
+          }
+        ]
+      },
+      {
+        "type": "carousel",
+        "cards": [
+          {
+            "card_index": 0,
+            "components": [
+              {
+                "type": "header",
+                "parameters": [
+                  {
+                    "type": "image",
+                    "image": {
+                      "link": "https://example.com/card1.jpg"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "button",
+                "sub_type": "quick_reply",
+                "index": 0,
+                "parameters": [
+                  {
+                    "type": "payload",
+                    "payload": "card-0-more"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "card_index": 1,
+            "components": [
+              {
+                "type": "header",
+                "parameters": [
+                  {
+                    "type": "image",
+                    "image": {
+                      "link": "https://example.com/card2.jpg"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "button",
+                "sub_type": "quick_reply",
+                "index": 0,
+                "parameters": [
+                  {
+                    "type": "payload",
+                    "payload": "card-1-more"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

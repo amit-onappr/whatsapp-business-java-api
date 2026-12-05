@@ -19,5 +19,9 @@ public enum ComponentType {
     /**
      * Buttons component type.
      */
-    BUTTONS
+    BUTTONS,
+    /**
+     * A row of cards, each with its own header, body and buttons. See {@link com.whatsapp.api.domain.templates.CarouselComponent}.
+     */
+    CAROUSEL
 }

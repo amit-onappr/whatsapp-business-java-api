@@ -19,7 +19,12 @@ public enum ComponentType {
     /**
      * Button component type.
      */
-    BUTTON("button");
+    BUTTON("button"),
+
+    /**
+     * The cards of a carousel template. See {@link com.whatsapp.api.domain.messages.CarouselComponent}.
+     */
+    CAROUSEL("carousel");
 
     private final String value;
 
